@@ -66,7 +66,7 @@ export default function HeroSection() {
                   <>
                     {/* Cached YouTube thumbnail */}
                     <img 
-                      src="https://img.youtube.com/vi/tPBNNkIsApE/maxresdefault.jpg"
+                      src="https://img.youtube.com/vi/a7BI_ABKk5Q/maxresdefault.jpg"
                       alt="Video thumbnail"
                       className="w-full h-full object-cover"
                       loading="eager"
@@ -86,7 +86,7 @@ export default function HeroSection() {
                 ) : (
                   <iframe 
                     className="w-full h-full"
-                    src="https://www.youtube.com/embed/tPBNNkIsApE?si=lBlMoJv7wWwUnnTq&autoplay=1" 
+                    src="https://www.youtube.com/embed/a7BI_ABKk5Q?si=5M_R3RenLTwQBbPj&autoplay=1"
                     title="YouTube video player" 
                     frameBorder="0" 
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
